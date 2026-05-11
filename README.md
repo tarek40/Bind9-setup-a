@@ -7,7 +7,7 @@
 ![Bash](https://img.shields.io/badge/Bash-Script-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
 
-**by [Abdelouahab Djoudi](https://github.com/Djoudi)**
+**by [Abdelouahab Djoudi](https://github.com/Djoudi)** ok
 
 </div>
 
